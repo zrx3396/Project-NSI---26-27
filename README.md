@@ -1,4 +1,4 @@
-# Mission santé — jeu de plateforme 2D
+# Mission santé : jeu de plateforme 2D
 
 Petit jeu de plateforme en Python/Pygame : le joueur parcourt plusieurs compartiments du corps pour soigner un patient malade et éliminer les foyers d'infection.
 
